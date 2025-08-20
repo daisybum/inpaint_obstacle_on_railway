@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  yolo-train:
+    build: .
+    image: yolo-unknown-synth:latest
+    container_name: yolo-training
+    volumes:
+      - ./data:/workspace/data
+      - ./runs:/workspace/runs
+      - ./configs:/workspace/configs
+      - /home/sanghyun/workspace/syc_rail_object/allframe:/workspace/data/backgrounds
+    working_dir: /workspace
+    command: tail -f /dev/null
+    environment:
+      - PYTHONPATH=/workspace
+      - HF_TOKEN=your_hf_token_here
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+              options:
+                nvidia.com.cuda.version: "12.8"

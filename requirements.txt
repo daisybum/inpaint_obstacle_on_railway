@@ -1,0 +1,26 @@
+# Core dependencies
+# Note: PyTorch will be installed separately with CUDA 12.9 support
+# pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu129
+
+# Diffusers and transformers for FLUX
+diffusers>=0.34.0
+transformers>=4.30.0
+accelerate>=0.20.0
+safetensors>=0.3.0
+
+# Computer vision
+opencv-python-headless>=4.8.0
+Pillow>=9.5.0
+numpy>=1.24.0
+
+# YOLO and training
+ultralytics>=8.0.0
+
+# Utilities
+PyYAML>=6.0
+tqdm>=4.65.0
+matplotlib>=3.7.0
+scikit-image>=0.21.0
+
+# Optional: for better performance
+xformers>=0.0.20; platform_machine != "aarch64"

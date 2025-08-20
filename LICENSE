@@ -1,0 +1,89 @@
+MIT License
+
+Copyright (c) 2024 YOLO Unknown Synth Dataset Generator
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+This project uses third-party software components that are subject to their own
+license terms:
+
+1. FLUX.1-Fill-dev Model
+   - Provider: Black Forest Labs (https://bfl.ai)
+   - License: FLUX.1 [dev] Non-Commercial License
+   - Notice: The FLUX.1-Fill-dev model is subject to a non-commercial license.
+     Commercial use of the model itself requires a separate commercial license.
+     However, the generated images/outputs may be used within the permitted scope.
+     For commercial licensing, please visit: https://bfl.ai
+   - Model Page: https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev
+
+2. Diffusers Library
+   - Provider: Hugging Face Inc.
+   - License: Apache License 2.0
+   - Repository: https://github.com/huggingface/diffusers
+
+3. Ultralytics YOLO
+   - Provider: Ultralytics
+   - License: AGPL-3.0 License
+   - Repository: https://github.com/ultralytics/ultralytics
+
+4. PyTorch
+   - Provider: Meta Platforms, Inc. and affiliates
+   - License: BSD 3-Clause License
+   - Repository: https://github.com/pytorch/pytorch
+
+5. OpenCV
+   - Provider: OpenCV Foundation
+   - License: Apache License 2.0
+   - Repository: https://github.com/opencv/opencv-python
+
+6. Other Dependencies
+   - See requirements.txt for a complete list of dependencies
+   - Each dependency is subject to its own license terms
+
+================================================================================
+
+IMPORTANT LICENSING NOTICE FOR FLUX.1-Fill-dev:
+
+The FLUX.1-Fill-dev model used in this project is licensed under the 
+FLUX.1 [dev] Non-Commercial License by Black Forest Labs.
+
+Key points:
+- The model itself cannot be used for commercial purposes without a commercial license
+- Generated images/outputs may be used within the scope of the license terms
+- For any commercial use, you must obtain a commercial license from Black Forest Labs
+- Please review the full license terms at:
+  https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev/blob/main/LICENSE.md
+
+By using this software, you acknowledge that you have read and agree to comply
+with all applicable license terms, including those of the FLUX.1-Fill-dev model.
+
+================================================================================
+
+DISCLAIMER:
+
+This software is provided for research and educational purposes. Users are
+responsible for ensuring compliance with all applicable licenses and regulations
+when using this software and any generated content.
+
+The authors and contributors of this project are not responsible for any misuse
+of the software or violations of third-party license terms.

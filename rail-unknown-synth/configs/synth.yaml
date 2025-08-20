@@ -1,0 +1,15 @@
+# 기본 설정 (필요 시 확장)
+# 민감정보: 실제 토큰을 파일에 직접 넣지 않는 것을 권장합니다.
+# 필요 시 일시적으로만 작성하거나, 별도 비공개 파일을 사용하세요.
+hf_token: ${HF_TOKEN}  # 환경 변수에서 읽어옴
+background_dir: data/backgrounds
+roi_mask_dir: data/roi_masks
+output_root: data/yolo
+train_val_split: 0.9
+max_images: 0
+steps: 50
+guidance: 30
+seed: 42
+min_circle_ratio: 0.04  # 1/25
+max_circle_ratio: 0.10  # 1/10
+prompts_file: data/prompts.txt
